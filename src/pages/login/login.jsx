@@ -5,14 +5,14 @@ import { useAuth } from "../../context/auth-context";
 
 export default function Login() {
   const navigate = useNavigate();
-    const { login } = useAuth();
+    // const { login } = useAuth();
   const [Correo, setCorreo] = useState('');
   const [Password, setPassword] = useState('');
   const [cargando, setCargando] = useState(false);
 
    const handleLogin = async (e) => {
-    e.preventDefault();
-    await login(Correo, Password);
+    // e.preventDefault();
+    // await login(Correo, Password);
   };
   return (
     <div className="vh-100 d-flex justify-content-center align-items-center" style={{ backgroundColor: "#D8DEEA" }}>

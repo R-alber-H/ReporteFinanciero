@@ -39,17 +39,17 @@ export default function Reportes() {
 
         <div className=" bg-dark-subtle p-2 mt-3 rounded-3 d-flex justify-content-center">
           <div className="d-flex justify-content-evenly mb-3 mt-3 col-8 ">
-            <select class="form-select w-25" aria-label="Default select example">
-              <option selected>Selecciones un mes</option>
-              {meses.map((mes) => (
-                <option value="1">{mes}</option>
+            <select className="form-select w-25" aria-label="Default select example">
+              <option value="">Selecciones un mes</option>
+              {meses.map((mes,index) => (
+                <option key={index} value={mes}>{mes}</option>
               ))}
             </select>
 
-            <select class="form-select w-25" aria-label="Default select example">
-              <option selected>Seleccione un año</option>
-              {anios.map((anio) => (
-                <option key={anio} value={anio}>{anio}</option>
+            <select className="form-select w-25" aria-label="Default select example">
+              <option value="">Seleccione un año</option>
+              {anios.map((anio,index) => (
+                <option key={index} value={anio}>{anio}</option>
               ))}
 
             </select>
