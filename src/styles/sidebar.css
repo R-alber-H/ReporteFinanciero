@@ -1,0 +1,96 @@
+
+.siderbar {
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 230px;
+  transition: all 0.3s ease;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.sidebar_ventas {
+  background-color: #162a61;
+}
+
+
+.sidebar_contabilidad {
+  background-color: #049e32;
+}
+
+.sidebar_compras {
+  background-color: #44474d;
+}
+
+/* Margen al contenido principal */
+.main-content-with-fixed-sidebar {
+  margin-left: 230px;
+  min-height: 100vh;
+}
+
+/* Links del menú */
+.sidebar-link {
+  color: #ffffff;
+  transition: all 0.2s ease;
+  border-radius: 8px;
+  width: 180px;
+  padding: 10px 15px;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.sidebar-link:hover {
+  color: #a0a3bd;
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateX(5px);
+}
+
+/* Avatar */
+.avatar {
+  width: 100px;
+  border-radius: 12px;
+}
+
+/* Texto de correo */
+.correo-text {
+  font-size: 0.85rem;
+  color: #dcdcdc;
+}
+
+.sidebar-link.active {
+  background: rgba(255, 255, 255, 0.1);
+  color: #a0a3bd;
+}
+
+
+/* Media query para pantallas grandes (ej: 1920x1080) */
+@media (min-width: 1600px) {
+  .siderbar {
+    width: 280px;
+  }
+
+  .main-content-with-fixed-sidebar {
+    margin-left: 280px;
+  }
+
+  .sidebar-link {
+    width: 220px;
+    font-size: 1rem;
+    padding: 12px 18px;
+  }
+
+  .avatar {
+    width: 120px;
+  }
+
+  .siderbar h6 {
+    font-size: 1.2rem;
+  }
+
+  .correo-text {
+    font-size: 0.95rem;
+  }
+}
